@@ -5,8 +5,6 @@ Saídas reais das ferramentas do servidor SpamWatch, executadas sobre os dados d
 ## 1. Prompt
 > Mostre a pasta de spam de todas as minhas caixas.
 
-- `listar_caixas()` → trabalho@empresa.com.br: 4 mensagens, 2 em spam; freelance@gmail.com: 3 mensagens, 1 em spam... (resultado real abaixo)
-
 ```json
 listar_caixas() = {"trabalho@empresa.com.br": {"total": 4, "spam": 2}, "freelance@gmail.com": {"total": 3, "spam": 2}}
 caixa_unificada(pasta='spam') = [

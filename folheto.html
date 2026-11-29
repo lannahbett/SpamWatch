@@ -1,0 +1,30 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>SpamWatch</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;max-width:800px;margin:2rem auto;line-height:1.5;color:#222}
+h1{color:#0b5fff}h2{border-bottom:2px solid #0b5fff;padding-bottom:4px;margin-top:2rem}
+code,pre{background:#f2f4f8;padding:2px 5px;border-radius:4px}pre{padding:10px;white-space:pre-wrap}
+.hero{background:#eaf1ff;padding:1rem 1.5rem;border-radius:8px}</style>
+<h1>SpamWatch</h1>
+<div class="hero"><b>Cansado de vasculhar o spam só para achar os e-mails que importam?</b><br>
+Uma visão única de todas as caixas. Regras curinga simples. Oportunidades genuínas resgatadas do spam.</div>
+<h2>1. Objetivo</h2><p>Um servidor MCP que permite a um assistente de IA gerenciar várias caixas de e-mail: unificá-las, bloquear spam com regras curinga e destacar pedidos reais de clientes, convites para palestras e parcerias escondidos no spam.</p>
+<h2>2. Necessidade a ser sanada</h2><p>Freelancers, consultores e palestrantes recebem e-mails em vários endereços. Os filtros de spam às vezes enterram contatos valiosos, e conferir cada pasta de spam manualmente toma tempo.</p>
+<h2>3. Problema</h2><ul><li>Várias caixas, várias pastas de spam.</li><li>Falsos positivos escondem e-mails que geram receita.</li><li>Regras de filtro são difíceis de escrever e de testar.</li></ul>
+<h2>4. Solução e evolução</h2>
+<ul><li><b>v1 (este projeto):</b> servidor MCP local, caixas de demonstração em JSON, 10 ferramentas e pontuação por palavras-chave.</li>
+<li><b>v2:</b> conectores reais IMAP/Gmail, somente leitura por padrão.</li>
+<li><b>v3:</b> aprendizado com os e-mails resgatados, integração com agenda para convites de palestra e resumo semanal.</li></ul>
+<h2>5. Aspectos técnicos</h2>
+<ul><li>Python + SDK oficial do MCP (FastMCP), transporte stdio.</li>
+<li>Curingas com <code>fnmatch</code>: <code>*</code> qualquer texto, <code>?</code> um caractere. Permitir vence bloquear.</li>
+<li>Pontuação de oportunidade: +2 por palavra-chave em três categorias (cliente, palestra, parceria); +3 se for personalizado; -5 para expressões de spam; -3 se o endereço de resposta divergir; -2 para muitos links.</li>
+<li>Segurança: <code>testar_regra</code> (simulação) antes de <code>adicionar_regra</code>; o resgate cria uma regra de permitir.</li></ul>
+<h2>6. Ferramentas</h2>
+<p>listar_caixas, caixa_unificada, adicionar_regra, listar_regras, excluir_regra, testar_regra, aplicar_regras, encontrar_oportunidades, resgatar_mensagem, relatorio_spam e o prompt resumo_diario.</p>
+<h2>7. Exemplo de prompt e resposta</h2>
+<pre>Prompt: Aplique minhas regras e encontre oportunidades reais no spam.
+Resultado (saída real das ferramentas com os dados de demonstração): 2 e-mails movidos para o spam. 3 candidatos:
+ 1. ana@congressotech.com.br - palestra - pontuação 15 (palestrante, conferência, painel)
+ 2. marcos@acme-varejo.com.br - cliente - pontuação 11 (orçamento, proposta, projeto)
+ 3. lea@startup.io - parceria - pontuação 7 (parceria, integração)</pre>
+<p>Detalhes completos em prompts_e_respostas.md.</p>
+</html>
