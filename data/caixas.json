@@ -1,0 +1,13 @@
+{
+  "trabalho@empresa.com.br": [
+    {"id": "t1", "pasta": "entrada", "data": "2026-11-26", "de": "promo@remedios-baratos.biz", "assunto": "100% grátis viagra aja agora", "corpo": "clique aqui agora http://a http://b"},
+    {"id": "t2", "pasta": "entrada", "data": "2026-11-26", "de": "chefe@empresa.com.br", "assunto": "Reunião semanal", "corpo": "Nos vemos às 10h."},
+    {"id": "t3", "pasta": "spam", "data": "2026-11-25", "de": "ana@congressotech.com.br", "assunto": "Convite para palestra no Congresso Tech Budapeste", "corpo": "Olá, gostaríamos de convidar você para falar como palestrante em nossa conferência em março. Detalhes do painel em anexo.", "personalizado": true},
+    {"id": "t4", "pasta": "spam", "data": "2026-11-24", "de": "premio@loteria-premio.xyz", "assunto": "Você é o ganhador!", "corpo": "loteria ganhador aja agora dinheiro grátis"}
+  ],
+  "freelance@gmail.com": [
+    {"id": "f1", "pasta": "spam", "data": "2026-11-26", "de": "marcos@acme-varejo.com.br", "assunto": "Pedido de orçamento: projeto de site", "corpo": "Olá, precisamos de uma proposta e orçamento para um novo projeto de site. Pode enviar seus serviços e prazos?", "personalizado": true},
+    {"id": "f2", "pasta": "spam", "data": "2026-11-23", "de": "lea@startup.io", "assunto": "Ideia de parceria", "corpo": "Gostaríamos de explorar uma parceria e integração com o seu produto.", "personalizado": true},
+    {"id": "f3", "pasta": "entrada", "data": "2026-11-27", "de": "ofertas@loja-mega.top", "assunto": "Mega PROMOÇÃO", "corpo": "compre agora"}
+  ]
+}
