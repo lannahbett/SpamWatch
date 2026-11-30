@@ -1,6 +1,6 @@
 # SpamWatch MCP
 
-Cansado de vasculhar o spam só para achar os e-mails que importam? O SpamWatch reúne todas as suas caixas de e-mail em uma só visão, bloqueia spam com regras curinga simples e resgata as oportunidades genuínas escondidas na pasta de spam.
+Cansado de vasculhar o spam só para achar os e-mails que importam? O SpamWatch reúne todas as suas caixas de e-mail em uma só visão, bloqueia spam com regras curinga simples e resgata as oportunidades genuínas escondidas na pasta de spam. Também disponível em: https://spamwatch.lovable.app
 
 ## Instalação
 ```
